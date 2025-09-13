@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  test-vector:
+    container_name: test-vector
+    image: public.ecr.aws/supabase/vector:0.28.1-alpine
+    restart: "no"
+    command: ["--version"]

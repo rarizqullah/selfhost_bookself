@@ -1,15 +1,15 @@
-# 📚 Digital Bookshelf
+#  Digital Bookshelf
 
 A modern PDF book management system built with Next.js, Prisma, and Supabase.
 
 ## Features
 
-- 📁 Upload and manage PDF books
-- 📖 PDF viewer with full-screen reading
-- 🗄️ Database storage with Prisma
-- 🚀 Fast file storage with Supabase
-- 📱 Responsive design
-- 🔍 Book metadata management
+- Upload and manage PDF books
+- PDF viewer with full-screen reading
+- Database storage with Prisma
+- Fast file storage with Supabase
+- Responsive design
+- Book metadata management
 
 ## Tech Stack
 

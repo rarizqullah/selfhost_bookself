@@ -103,6 +103,32 @@ bookshelf/
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anonymous key |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key |
 
+## Deployment
+
+### Local Development
+
+1. Copy `.env.example` to `.env` and fill in your configuration
+2. Start Supabase services: `bun run start-all`
+3. Run migrations: `bunx prisma migrate dev`
+4. Start development server: `bun run dev`
+
+### Production
+
+The application can be deployed to platforms like Vercel, Netlify, or any Node.js hosting provider.
+
+**Environment Setup:**
+- Set all required environment variables
+- Ensure PostgreSQL database is accessible
+- Configure Supabase project for production
+
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch: `git checkout -b feature/amazing-feature`
+3. Commit your changes: `git commit -m 'Add amazing feature'`
+4. Push to the branch: `git push origin feature/amazing-feature`
+5. Open a Pull Request
+
 ## License
 
 MIT

@@ -1,4 +1,4 @@
-#  Digital Bookshelf
+# Digital Bookshelf
 
 A modern PDF book management system built with Next.js, Prisma, and Supabase.
 
@@ -48,6 +48,7 @@ cp .env.example .env
 4. Update `.env` with your configuration:
    - Database URL
    - Supabase URL and keys
+   - All Supabase self-hosted settings are included in this single file
 
 5. Run database migrations:
 ```bash
@@ -96,18 +97,30 @@ bookshelf/
 
 ## Environment Variables
 
+## Environment Configuration
+
+This project uses a **centralized configuration approach** with a single `.env` file in the root directory that contains:
+- Next.js application settings
+- Database configuration 
+- Complete Supabase self-hosted configuration
+
+The `supabase-selfhost/.env` file is a symbolic link to the root `.env` file to avoid duplication and ensure consistency.
+
+### Environment Variables
+
 | Variable | Description |
 |----------|-------------|
 | `DATABASE_URL` | PostgreSQL connection string |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anonymous key |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key |
+| Additional Supabase variables | Complete self-hosted Supabase configuration |
 
 ## Deployment
 
 ### Local Development
 
-1. Copy `.env.example` to `.env` and fill in your configuration
+1. Copy `.env.example` to `.env` and fill in your configuration (single file contains both Next.js and Supabase config)
 2. Start Supabase services: `bun run start-all`
 3. Run migrations: `bunx prisma migrate dev`
 4. Start development server: `bun run dev`

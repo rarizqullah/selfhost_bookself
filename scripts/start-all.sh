@@ -3,8 +3,8 @@
 # Script untuk memulai semua service
 echo "🚀 Starting Bookshelf Application..."
 
-# Set current directory
-cd "$(dirname "$0")"
+# Set current directory to project root
+cd "$(dirname "$0")/.."
 
 # Get current IP address
 CURRENT_IP=$(ip route get 1 | awk '{print $7}' | head -1)
